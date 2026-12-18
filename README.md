@@ -1,9 +1,15 @@
-# codex-notify
+**English** | [Русский](README.ru.md)
 
-Инструкции для Telegram-уведомлений через собственный совместимый HTTPS API. Сервер и бот в комплект не входят. Храните настройки вне репозитория.
+# Codex Notify
 
-## Установка
+Send Telegram alerts when a Codex task finishes or needs attention. Supply your own bot and a compatible HTTPS API. Keep credentials outside the repository.
 
-Скопируйте папку репозитория в `~/.codex/skills/codex-notify`, сохранив структуру файлов. В новой сессии Codex вызовите `$codex-notify` и опишите задачу.
+## Installation
 
-[Инструкции навыка](SKILL.md)
+Copy the repository contents into `~/.codex/skills/codex-notify/`, keeping the directory structure intact. Start a new Codex session.
+
+## Example
+
+> `$codex-notify` Check the notification service configuration without sending a message.
+
+[Skill instructions (in Russian)](SKILL.md)
